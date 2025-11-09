@@ -1,0 +1,1001 @@
+student_id,reason,leave_type,duration,attendance_percentage,previous_leaves,approval_status
+S1001,Academic event participation,Emergency,7,93,1,Approved
+S1002,Seminar presentation outside campus,Emergency,7,95,3,Approved
+S1003,Academic event participation,Medical,4,89,9,Approved
+S1004,I have a fever and need rest,Academic,7,90,2,Rejected
+S1005,Going to attend cousin's marriage,Personal,5,100,1,Rejected
+S1006,Participating in college fest,Emergency,4,96,0,Approved
+S1007,Medical appointment scheduled,Personal,5,82,7,Approved
+S1008,Academic event participation,Academic,2,75,1,Approved
+S1009,Participating in college fest,Academic,6,81,0,Approved
+S1010,Project submission in another department,Emergency,3,62,9,Approved
+S1011,Want to attend a friend's ceremony,Medical,7,55,8,Rejected
+S1012,Seminar presentation outside campus,Personal,6,54,2,Rejected
+S1013,Want to attend a friend's ceremony,Medical,6,92,9,Approved
+S1014,Urgent family issue,Emergency,5,80,10,Approved
+S1015,Urgent family issue,Academic,2,55,5,Rejected
+S1016,Need to visit home due to personal reason,Academic,4,59,8,Rejected
+S1017,Headache and body pain,Personal,7,68,0,Approved
+S1018,Seminar presentation outside campus,Emergency,3,52,1,Rejected
+S1019,Attending a relative's wedding,Emergency,4,80,9,Approved
+S1020,Going to attend a workshop,Academic,2,92,1,Approved
+S1021,I have a fever and need rest,Personal,6,98,9,Approved
+S1022,Going to attend a workshop,Academic,1,96,10,Approved
+S1023,Headache and body pain,Academic,5,71,7,Rejected
+S1024,Health issue,Emergency,1,86,7,Approved
+S1025,Medical appointment scheduled,Emergency,7,58,5,Rejected
+S1026,Family emergency at home,Academic,2,51,2,Approved
+S1027,Health issue,Personal,6,100,8,Rejected
+S1028,Attending a relative's wedding,Academic,4,80,10,Approved
+S1029,Travelling to hometown,Medical,7,96,3,Approved
+S1030,Attending a relative's wedding,Emergency,3,76,6,Approved
+S1031,Need to attend competition,Emergency,1,89,6,Approved
+S1032,Going to attend cousin's marriage,Emergency,2,82,0,Approved
+S1033,Going to attend a workshop,Academic,2,50,0,Approved
+S1034,Project submission in another department,Academic,4,65,0,Rejected
+S1035,Seminar presentation outside campus,Emergency,7,93,2,Approved
+S1036,Visiting home for festival,Emergency,7,59,2,Rejected
+S1037,Medical appointment scheduled,Academic,7,56,0,Approved
+S1038,Travelling to hometown,Medical,2,56,0,Approved
+S1039,I have a fever and need rest,Personal,3,64,8,Rejected
+S1040,Medical appointment scheduled,Personal,1,62,8,Approved
+S1041,I have a fever and need rest,Medical,2,72,2,Approved
+S1042,Severe cold and cough,Medical,6,95,9,Approved
+S1043,Going to attend cousin's marriage,Personal,4,56,6,Approved
+S1044,Medical checkup required,Emergency,4,78,5,Rejected
+S1045,Travelling to hometown,Emergency,7,53,5,Approved
+S1046,Want to attend a friend's ceremony,Academic,7,100,5,Rejected
+S1047,Seminar presentation outside campus,Academic,1,76,4,Approved
+S1048,Medical appointment scheduled,Academic,2,59,1,Approved
+S1049,Headache and body pain,Personal,1,97,4,Approved
+S1050,Participating in college fest,Emergency,1,94,9,Approved
+S1051,Need to visit home due to personal reason,Emergency,3,50,6,Rejected
+S1052,Going to attend a workshop,Medical,7,99,10,Approved
+S1053,Medical checkup required,Medical,2,71,1,Approved
+S1054,Project submission in another department,Medical,4,70,1,Approved
+S1055,Headache and body pain,Medical,3,67,8,Approved
+S1056,Medical checkup required,Academic,1,89,2,Approved
+S1057,Going to attend cousin's marriage,Academic,1,72,9,Rejected
+S1058,Attending a relative's wedding,Academic,5,73,2,Approved
+S1059,Health issue,Academic,7,51,2,Rejected
+S1060,Need to attend competition,Personal,3,93,5,Rejected
+S1061,Travelling to hometown,Academic,5,74,9,Rejected
+S1062,Travelling to hometown,Academic,5,76,8,Rejected
+S1063,Headache and body pain,Academic,5,51,9,Rejected
+S1064,Academic event participation,Medical,2,67,7,Approved
+S1065,Seminar presentation outside campus,Personal,7,98,6,Approved
+S1066,Participating in college fest,Medical,5,79,1,Approved
+S1067,Going to attend cousin's marriage,Personal,2,85,1,Approved
+S1068,Medical appointment scheduled,Medical,3,58,3,Rejected
+S1069,Going to attend cousin's marriage,Personal,3,94,3,Rejected
+S1070,Participating in college fest,Medical,7,89,4,Approved
+S1071,Going to attend a workshop,Emergency,5,78,4,Approved
+S1072,Want to attend a friend's ceremony,Personal,1,85,8,Rejected
+S1073,Medical checkup required,Personal,4,53,10,Approved
+S1074,Seminar presentation outside campus,Medical,7,68,3,Approved
+S1075,Headache and body pain,Emergency,2,95,6,Approved
+S1076,Headache and body pain,Academic,2,79,10,Approved
+S1077,Going to attend cousin's marriage,Personal,2,81,5,Approved
+S1078,Headache and body pain,Emergency,7,82,8,Rejected
+S1079,Attending a relative's wedding,Personal,7,98,5,Approved
+S1080,Project submission in another department,Academic,5,97,2,Approved
+S1081,Going to attend cousin's marriage,Academic,1,79,2,Approved
+S1082,Travelling to hometown,Medical,3,87,0,Approved
+S1083,Severe cold and cough,Academic,2,100,8,Rejected
+S1084,Family emergency at home,Academic,4,61,0,Approved
+S1085,Going to attend a workshop,Personal,6,57,1,Rejected
+S1086,Need to attend competition,Emergency,3,53,10,Approved
+S1087,I have a fever and need rest,Emergency,3,72,1,Approved
+S1088,Attending a relative's wedding,Emergency,2,80,7,Rejected
+S1089,Health issue,Emergency,6,54,8,Rejected
+S1090,Attending a relative's wedding,Academic,2,61,1,Approved
+S1091,Project submission in another department,Emergency,3,79,2,Rejected
+S1092,Academic event participation,Emergency,1,58,3,Approved
+S1093,Travelling to hometown,Personal,7,80,3,Approved
+S1094,Want to attend a friend's ceremony,Medical,1,78,9,Approved
+S1095,Need to visit home due to personal reason,Academic,4,54,7,Approved
+S1096,Headache and body pain,Medical,7,52,3,Approved
+S1097,Visiting home for festival,Personal,1,92,2,Approved
+S1098,Going to attend cousin's marriage,Emergency,3,94,6,Approved
+S1099,Academic event participation,Emergency,2,66,1,Approved
+S1100,Participating in college fest,Emergency,2,55,9,Rejected
+S1101,Need to visit home due to personal reason,Medical,7,89,6,Approved
+S1102,Seminar presentation outside campus,Personal,4,97,2,Approved
+S1103,Headache and body pain,Emergency,1,66,4,Approved
+S1104,Want to attend a friend's ceremony,Personal,2,65,7,Rejected
+S1105,Academic event participation,Personal,5,93,10,Approved
+S1106,Need to visit home due to personal reason,Medical,1,73,6,Approved
+S1107,Severe cold and cough,Emergency,7,73,1,Rejected
+S1108,Want to attend a friend's ceremony,Emergency,3,70,0,Rejected
+S1109,Need to visit home due to personal reason,Personal,5,63,3,Rejected
+S1110,Headache and body pain,Emergency,3,95,10,Rejected
+S1111,Travelling to hometown,Medical,1,72,5,Approved
+S1112,Need to visit home due to personal reason,Academic,1,79,3,Approved
+S1113,Travelling to hometown,Emergency,2,80,9,Rejected
+S1114,Urgent family issue,Academic,2,56,7,Approved
+S1115,I have a fever and need rest,Personal,6,60,9,Approved
+S1116,Urgent family issue,Medical,4,62,2,Rejected
+S1117,Attending a relative's wedding,Emergency,5,95,6,Approved
+S1118,Academic event participation,Medical,6,75,1,Approved
+S1119,Want to attend a friend's ceremony,Medical,5,99,2,Approved
+S1120,Severe cold and cough,Academic,7,92,0,Rejected
+S1121,Going to attend cousin's marriage,Academic,2,84,2,Approved
+S1122,Attending a relative's wedding,Medical,5,58,10,Rejected
+S1123,Medical checkup required,Academic,3,95,10,Rejected
+S1124,Project submission in another department,Medical,6,64,0,Approved
+S1125,Project submission in another department,Medical,5,96,6,Approved
+S1126,I have a fever and need rest,Medical,2,64,6,Approved
+S1127,Going to attend cousin's marriage,Medical,5,51,5,Rejected
+S1128,Need to attend competition,Academic,4,65,6,Approved
+S1129,Want to attend a friend's ceremony,Emergency,7,60,3,Approved
+S1130,Medical appointment scheduled,Personal,7,94,7,Rejected
+S1131,Academic event participation,Academic,5,95,2,Approved
+S1132,Visiting home for festival,Personal,6,68,10,Approved
+S1133,Seminar presentation outside campus,Personal,6,51,2,Rejected
+S1134,Participating in college fest,Personal,4,96,0,Rejected
+S1135,Going to attend a workshop,Medical,5,51,4,Approved
+S1136,Need to visit home due to personal reason,Emergency,5,51,1,Approved
+S1137,Family emergency at home,Academic,6,58,2,Approved
+S1138,Going to attend a workshop,Medical,4,72,7,Approved
+S1139,Travelling to hometown,Personal,3,71,1,Approved
+S1140,Medical checkup required,Personal,6,65,4,Rejected
+S1141,Severe cold and cough,Emergency,5,58,2,Rejected
+S1142,Travelling to hometown,Academic,1,65,6,Approved
+S1143,Visiting home for festival,Emergency,3,63,0,Rejected
+S1144,Medical appointment scheduled,Personal,3,65,6,Approved
+S1145,Health issue,Emergency,1,60,0,Approved
+S1146,Attending a relative's wedding,Medical,1,94,9,Approved
+S1147,Going to attend a workshop,Medical,4,91,3,Approved
+S1148,Headache and body pain,Medical,5,87,3,Approved
+S1149,Need to attend competition,Academic,6,86,5,Approved
+S1150,Family emergency at home,Medical,2,90,1,Approved
+S1151,Visiting home for festival,Medical,5,90,6,Approved
+S1152,Medical checkup required,Medical,7,89,8,Approved
+S1153,Travelling to hometown,Personal,4,72,9,Rejected
+S1154,Severe cold and cough,Personal,7,94,7,Rejected
+S1155,Academic event participation,Academic,5,89,5,Approved
+S1156,Seminar presentation outside campus,Emergency,2,55,9,Rejected
+S1157,Medical checkup required,Emergency,3,99,3,Approved
+S1158,Headache and body pain,Emergency,3,85,7,Rejected
+S1159,I have a fever and need rest,Academic,7,58,5,Rejected
+S1160,Family emergency at home,Medical,1,67,9,Approved
+S1161,Urgent family issue,Emergency,1,74,3,Approved
+S1162,Urgent family issue,Academic,2,77,7,Approved
+S1163,Medical checkup required,Medical,2,88,10,Approved
+S1164,Seminar presentation outside campus,Personal,3,81,7,Rejected
+S1165,Travelling to hometown,Academic,2,72,4,Approved
+S1166,Seminar presentation outside campus,Medical,6,69,3,Approved
+S1167,Health issue,Personal,1,91,1,Approved
+S1168,Need to visit home due to personal reason,Medical,7,60,5,Rejected
+S1169,Need to attend competition,Medical,3,83,9,Approved
+S1170,Health issue,Personal,2,80,8,Rejected
+S1171,Seminar presentation outside campus,Academic,5,92,8,Rejected
+S1172,Severe cold and cough,Medical,7,79,10,Approved
+S1173,Medical checkup required,Personal,6,95,4,Rejected
+S1174,Attending a relative's wedding,Academic,6,78,5,Approved
+S1175,Academic event participation,Emergency,2,81,7,Rejected
+S1176,Family emergency at home,Medical,6,82,3,Approved
+S1177,Headache and body pain,Medical,7,69,8,Approved
+S1178,Seminar presentation outside campus,Emergency,7,85,9,Approved
+S1179,Need to visit home due to personal reason,Personal,6,77,6,Approved
+S1180,Medical checkup required,Emergency,7,95,9,Approved
+S1181,I have a fever and need rest,Academic,2,78,3,Approved
+S1182,Participating in college fest,Emergency,5,68,6,Rejected
+S1183,Medical appointment scheduled,Academic,3,63,10,Rejected
+S1184,Going to attend a workshop,Personal,1,92,0,Approved
+S1185,Severe cold and cough,Personal,4,62,3,Approved
+S1186,Project submission in another department,Medical,2,100,0,Approved
+S1187,Need to attend competition,Emergency,6,82,5,Approved
+S1188,Medical appointment scheduled,Academic,5,60,2,Rejected
+S1189,Academic event participation,Academic,4,96,5,Approved
+S1190,Severe cold and cough,Medical,3,95,7,Approved
+S1191,Seminar presentation outside campus,Emergency,2,52,9,Rejected
+S1192,Going to attend cousin's marriage,Academic,1,51,7,Rejected
+S1193,Urgent family issue,Medical,1,96,10,Approved
+S1194,Seminar presentation outside campus,Emergency,5,96,1,Rejected
+S1195,Family emergency at home,Personal,4,91,5,Rejected
+S1196,Seminar presentation outside campus,Academic,4,54,7,Rejected
+S1197,Severe cold and cough,Personal,2,100,4,Approved
+S1198,Medical checkup required,Emergency,7,65,1,Rejected
+S1199,Travelling to hometown,Personal,7,97,4,Rejected
+S1200,Headache and body pain,Emergency,5,90,6,Approved
+S1201,Need to attend competition,Personal,5,95,0,Approved
+S1202,Going to attend a workshop,Emergency,2,71,6,Rejected
+S1203,Project submission in another department,Medical,3,100,10,Approved
+S1204,Need to attend competition,Medical,6,96,6,Approved
+S1205,Health issue,Medical,3,51,7,Approved
+S1206,Family emergency at home,Personal,1,52,3,Approved
+S1207,Medical appointment scheduled,Emergency,2,75,6,Rejected
+S1208,Urgent family issue,Personal,4,84,4,Approved
+S1209,Family emergency at home,Emergency,2,86,7,Rejected
+S1210,Academic event participation,Academic,2,71,1,Approved
+S1211,Health issue,Academic,4,92,7,Approved
+S1212,I have a fever and need rest,Emergency,1,93,9,Rejected
+S1213,Health issue,Medical,3,95,10,Approved
+S1214,Need to visit home due to personal reason,Medical,7,53,5,Rejected
+S1215,Health issue,Medical,6,55,10,Rejected
+S1216,Need to visit home due to personal reason,Medical,4,64,6,Rejected
+S1217,Health issue,Emergency,1,62,5,Rejected
+S1218,Participating in college fest,Medical,2,92,9,Approved
+S1219,Urgent family issue,Emergency,7,78,5,Rejected
+S1220,Medical checkup required,Medical,6,57,1,Rejected
+S1221,Want to attend a friend's ceremony,Medical,7,92,5,Approved
+S1222,Health issue,Medical,7,100,10,Approved
+S1223,Participating in college fest,Emergency,2,97,1,Approved
+S1224,Health issue,Personal,7,66,3,Rejected
+S1225,Academic event participation,Personal,1,70,7,Rejected
+S1226,Need to visit home due to personal reason,Personal,1,88,8,Approved
+S1227,Seminar presentation outside campus,Emergency,5,83,6,Rejected
+S1228,Need to visit home due to personal reason,Medical,6,61,2,Rejected
+S1229,Seminar presentation outside campus,Emergency,2,77,2,Approved
+S1230,Project submission in another department,Personal,7,74,1,Approved
+S1231,Headache and body pain,Medical,2,53,8,Approved
+S1232,Attending a relative's wedding,Personal,7,60,10,Approved
+S1233,Medical appointment scheduled,Personal,4,59,5,Rejected
+S1234,Need to visit home due to personal reason,Medical,4,91,9,Approved
+S1235,Visiting home for festival,Academic,3,92,2,Approved
+S1236,Travelling to hometown,Academic,5,98,3,Approved
+S1237,I have a fever and need rest,Emergency,7,96,6,Rejected
+S1238,Travelling to hometown,Personal,4,54,9,Rejected
+S1239,Need to visit home due to personal reason,Emergency,5,58,3,Rejected
+S1240,Urgent family issue,Emergency,6,89,8,Approved
+S1241,Headache and body pain,Personal,5,80,9,Rejected
+S1242,Severe cold and cough,Medical,7,52,6,Rejected
+S1243,I have a fever and need rest,Emergency,7,74,6,Rejected
+S1244,Seminar presentation outside campus,Medical,5,92,6,Approved
+S1245,Travelling to hometown,Medical,7,93,8,Approved
+S1246,Need to visit home due to personal reason,Personal,3,67,6,Rejected
+S1247,Want to attend a friend's ceremony,Personal,6,57,8,Rejected
+S1248,Severe cold and cough,Emergency,7,98,7,Approved
+S1249,Going to attend cousin's marriage,Personal,6,89,10,Rejected
+S1250,Academic event participation,Medical,7,51,5,Approved
+S1251,Travelling to hometown,Academic,4,50,8,Approved
+S1252,Travelling to hometown,Personal,3,72,4,Approved
+S1253,Visiting home for festival,Personal,4,56,0,Approved
+S1254,Want to attend a friend's ceremony,Personal,3,64,3,Approved
+S1255,Family emergency at home,Academic,6,92,5,Rejected
+S1256,Family emergency at home,Personal,4,79,7,Approved
+S1257,Headache and body pain,Medical,6,54,10,Rejected
+S1258,Academic event participation,Personal,6,60,9,Approved
+S1259,Visiting home for festival,Academic,6,90,3,Rejected
+S1260,Attending a relative's wedding,Emergency,7,85,6,Rejected
+S1261,Seminar presentation outside campus,Personal,3,99,0,Rejected
+S1262,Headache and body pain,Medical,5,98,5,Approved
+S1263,Want to attend a friend's ceremony,Emergency,6,88,1,Rejected
+S1264,Medical checkup required,Academic,2,74,4,Approved
+S1265,I have a fever and need rest,Personal,6,65,5,Approved
+S1266,Going to attend a workshop,Medical,1,72,1,Approved
+S1267,Seminar presentation outside campus,Emergency,1,71,7,Rejected
+S1268,Seminar presentation outside campus,Emergency,2,88,2,Approved
+S1269,Academic event participation,Emergency,1,95,1,Approved
+S1270,Need to visit home due to personal reason,Personal,1,65,6,Approved
+S1271,Going to attend cousin's marriage,Emergency,2,59,0,Approved
+S1272,Need to attend competition,Medical,5,62,8,Rejected
+S1273,I have a fever and need rest,Emergency,1,75,1,Approved
+S1274,Attending a relative's wedding,Emergency,3,58,8,Approved
+S1275,Project submission in another department,Emergency,3,55,7,Rejected
+S1276,Attending a relative's wedding,Personal,6,77,5,Approved
+S1277,Headache and body pain,Academic,7,89,8,Approved
+S1278,Severe cold and cough,Personal,1,97,1,Approved
+S1279,Going to attend cousin's marriage,Personal,2,66,0,Approved
+S1280,Travelling to hometown,Emergency,2,71,5,Rejected
+S1281,Participating in college fest,Emergency,1,81,4,Approved
+S1282,Travelling to hometown,Medical,4,76,3,Approved
+S1283,Need to visit home due to personal reason,Personal,4,80,7,Rejected
+S1284,Family emergency at home,Medical,3,89,5,Approved
+S1285,Urgent family issue,Medical,5,98,3,Approved
+S1286,Severe cold and cough,Academic,6,64,2,Rejected
+S1287,Need to visit home due to personal reason,Medical,6,72,8,Approved
+S1288,Family emergency at home,Medical,5,86,1,Approved
+S1289,Health issue,Emergency,6,93,10,Approved
+S1290,Project submission in another department,Personal,1,51,1,Approved
+S1291,Going to attend a workshop,Medical,3,95,0,Approved
+S1292,Going to attend a workshop,Personal,6,84,9,Rejected
+S1293,Going to attend a workshop,Emergency,1,74,7,Rejected
+S1294,Seminar presentation outside campus,Academic,1,57,8,Approved
+S1295,Need to visit home due to personal reason,Emergency,3,71,6,Approved
+S1296,Need to attend competition,Academic,6,100,8,Approved
+S1297,Participating in college fest,Personal,7,78,9,Rejected
+S1298,Urgent family issue,Emergency,6,83,0,Approved
+S1299,Health issue,Personal,2,86,3,Approved
+S1300,Seminar presentation outside campus,Medical,3,62,1,Rejected
+S1301,Visiting home for festival,Academic,4,79,8,Rejected
+S1302,I have a fever and need rest,Emergency,2,94,10,Rejected
+S1303,Need to attend competition,Personal,1,98,6,Approved
+S1304,Participating in college fest,Medical,2,57,7,Rejected
+S1305,Urgent family issue,Academic,6,68,0,Rejected
+S1306,Going to attend a workshop,Academic,1,65,10,Rejected
+S1307,Going to attend cousin's marriage,Personal,3,86,6,Rejected
+S1308,Travelling to hometown,Emergency,5,89,8,Rejected
+S1309,Urgent family issue,Personal,1,96,10,Rejected
+S1310,Severe cold and cough,Emergency,6,95,5,Rejected
+S1311,Going to attend a workshop,Academic,5,76,5,Rejected
+S1312,Want to attend a friend's ceremony,Academic,1,69,9,Rejected
+S1313,Participating in college fest,Emergency,6,91,1,Rejected
+S1314,Health issue,Personal,5,99,3,Rejected
+S1315,Going to attend a workshop,Medical,6,76,0,Approved
+S1316,Travelling to hometown,Academic,6,73,10,Rejected
+S1317,Medical checkup required,Medical,1,62,5,Approved
+S1318,Attending a relative's wedding,Medical,5,65,4,Approved
+S1319,Project submission in another department,Emergency,3,98,1,Approved
+S1320,Family emergency at home,Personal,3,53,3,Rejected
+S1321,Travelling to hometown,Personal,6,72,5,Rejected
+S1322,Travelling to hometown,Emergency,1,58,9,Rejected
+S1323,Headache and body pain,Emergency,2,77,3,Approved
+S1324,Attending a relative's wedding,Academic,4,87,9,Approved
+S1325,Travelling to hometown,Medical,5,84,3,Approved
+S1326,Medical appointment scheduled,Academic,5,96,1,Approved
+S1327,Health issue,Emergency,6,98,4,Rejected
+S1328,Going to attend cousin's marriage,Personal,3,64,4,Rejected
+S1329,Urgent family issue,Personal,5,94,0,Rejected
+S1330,Visiting home for festival,Personal,1,51,6,Rejected
+S1331,I have a fever and need rest,Academic,1,55,3,Approved
+S1332,Urgent family issue,Emergency,4,65,0,Rejected
+S1333,Participating in college fest,Personal,6,86,9,Rejected
+S1334,Academic event participation,Academic,2,53,1,Approved
+S1335,Medical appointment scheduled,Emergency,2,98,0,Approved
+S1336,Travelling to hometown,Personal,2,56,5,Rejected
+S1337,Going to attend cousin's marriage,Emergency,2,93,9,Approved
+S1338,Urgent family issue,Emergency,7,58,2,Rejected
+S1339,Family emergency at home,Emergency,6,89,0,Rejected
+S1340,Project submission in another department,Emergency,3,50,7,Approved
+S1341,Urgent family issue,Medical,7,77,10,Approved
+S1342,Medical appointment scheduled,Medical,3,99,5,Approved
+S1343,Medical checkup required,Emergency,7,76,5,Rejected
+S1344,Project submission in another department,Emergency,6,77,1,Approved
+S1345,Travelling to hometown,Academic,6,88,2,Approved
+S1346,Going to attend cousin's marriage,Emergency,1,78,5,Rejected
+S1347,I have a fever and need rest,Academic,4,86,7,Rejected
+S1348,Medical appointment scheduled,Medical,1,51,9,Rejected
+S1349,Severe cold and cough,Emergency,2,92,8,Rejected
+S1350,I have a fever and need rest,Medical,7,100,7,Approved
+S1351,Attending a relative's wedding,Academic,2,68,2,Approved
+S1352,Travelling to hometown,Personal,6,63,3,Approved
+S1353,Visiting home for festival,Medical,6,72,9,Approved
+S1354,Travelling to hometown,Academic,2,58,7,Rejected
+S1355,Visiting home for festival,Personal,7,80,7,Approved
+S1356,Visiting home for festival,Academic,4,100,5,Approved
+S1357,Going to attend cousin's marriage,Academic,7,54,8,Rejected
+S1358,Medical appointment scheduled,Academic,5,72,2,Rejected
+S1359,Participating in college fest,Emergency,7,85,7,Approved
+S1360,Health issue,Personal,6,73,9,Approved
+S1361,Urgent family issue,Academic,7,55,9,Approved
+S1362,Academic event participation,Personal,3,74,1,Rejected
+S1363,Headache and body pain,Emergency,1,84,2,Approved
+S1364,Visiting home for festival,Personal,1,91,5,Approved
+S1365,Participating in college fest,Medical,5,63,6,Approved
+S1366,Attending a relative's wedding,Academic,6,66,5,Approved
+S1367,Headache and body pain,Academic,2,66,4,Approved
+S1368,Urgent family issue,Personal,4,50,7,Rejected
+S1369,Need to attend competition,Personal,7,91,10,Approved
+S1370,Need to attend competition,Medical,7,71,6,Approved
+S1371,Family emergency at home,Emergency,1,73,6,Approved
+S1372,Academic event participation,Academic,6,71,10,Approved
+S1373,Medical checkup required,Personal,5,93,4,Approved
+S1374,Attending a relative's wedding,Medical,3,70,0,Approved
+S1375,Academic event participation,Emergency,2,76,3,Approved
+S1376,Going to attend a workshop,Medical,1,82,6,Approved
+S1377,Urgent family issue,Medical,6,57,3,Rejected
+S1378,Travelling to hometown,Academic,5,70,7,Approved
+S1379,Want to attend a friend's ceremony,Emergency,2,62,9,Approved
+S1380,Health issue,Medical,2,86,0,Approved
+S1381,Going to attend cousin's marriage,Medical,4,86,8,Approved
+S1382,Headache and body pain,Medical,3,90,2,Approved
+S1383,Medical appointment scheduled,Personal,1,54,8,Rejected
+S1384,Health issue,Academic,6,73,7,Rejected
+S1385,Need to visit home due to personal reason,Personal,7,79,5,Rejected
+S1386,Need to visit home due to personal reason,Academic,5,80,6,Approved
+S1387,I have a fever and need rest,Emergency,6,53,4,Approved
+S1388,I have a fever and need rest,Emergency,2,53,7,Approved
+S1389,Medical appointment scheduled,Medical,7,84,1,Approved
+S1390,Academic event participation,Emergency,4,72,10,Approved
+S1391,Urgent family issue,Medical,7,99,0,Approved
+S1392,Severe cold and cough,Medical,2,73,9,Approved
+S1393,Family emergency at home,Medical,6,52,4,Rejected
+S1394,Participating in college fest,Emergency,7,73,4,Rejected
+S1395,Headache and body pain,Personal,4,76,9,Approved
+S1396,Project submission in another department,Emergency,6,54,1,Rejected
+S1397,I have a fever and need rest,Emergency,2,68,3,Approved
+S1398,Urgent family issue,Academic,2,62,1,Approved
+S1399,Travelling to hometown,Personal,6,64,8,Approved
+S1400,Participating in college fest,Emergency,6,52,6,Rejected
+S1401,I have a fever and need rest,Medical,6,73,4,Approved
+S1402,Want to attend a friend's ceremony,Personal,1,63,5,Approved
+S1403,Medical appointment scheduled,Emergency,2,83,4,Approved
+S1404,Medical checkup required,Academic,4,69,8,Approved
+S1405,Severe cold and cough,Personal,3,72,3,Rejected
+S1406,Visiting home for festival,Emergency,3,70,2,Rejected
+S1407,Need to attend competition,Emergency,4,73,2,Approved
+S1408,Want to attend a friend's ceremony,Emergency,3,73,1,Approved
+S1409,Medical checkup required,Medical,5,85,8,Approved
+S1410,Urgent family issue,Academic,7,97,4,Approved
+S1411,Family emergency at home,Personal,7,55,9,Rejected
+S1412,Travelling to hometown,Personal,3,67,5,Approved
+S1413,I have a fever and need rest,Emergency,3,74,7,Approved
+S1414,Medical appointment scheduled,Personal,4,86,1,Approved
+S1415,Health issue,Personal,5,97,4,Approved
+S1416,Urgent family issue,Academic,5,83,0,Rejected
+S1417,Headache and body pain,Medical,1,61,1,Approved
+S1418,Academic event participation,Academic,5,80,6,Rejected
+S1419,Attending a relative's wedding,Emergency,1,82,1,Approved
+S1420,Want to attend a friend's ceremony,Medical,7,53,10,Approved
+S1421,Participating in college fest,Emergency,6,94,6,Rejected
+S1422,Need to attend competition,Medical,4,80,1,Approved
+S1423,Medical appointment scheduled,Personal,6,60,0,Approved
+S1424,Urgent family issue,Personal,5,66,2,Approved
+S1425,Participating in college fest,Emergency,6,59,0,Approved
+S1426,Medical appointment scheduled,Medical,2,89,7,Approved
+S1427,Attending a relative's wedding,Academic,5,85,6,Rejected
+S1428,Urgent family issue,Emergency,3,76,2,Approved
+S1429,Seminar presentation outside campus,Academic,2,84,5,Approved
+S1430,Urgent family issue,Personal,2,77,5,Approved
+S1431,Headache and body pain,Academic,3,78,10,Approved
+S1432,Need to visit home due to personal reason,Medical,6,88,5,Approved
+S1433,Going to attend cousin's marriage,Academic,7,66,7,Approved
+S1434,Going to attend a workshop,Medical,5,95,0,Approved
+S1435,Urgent family issue,Emergency,4,52,7,Rejected
+S1436,I have a fever and need rest,Academic,2,83,1,Approved
+S1437,Travelling to hometown,Academic,5,59,0,Approved
+S1438,Severe cold and cough,Medical,7,90,9,Approved
+S1439,Urgent family issue,Personal,6,54,10,Rejected
+S1440,Medical checkup required,Academic,2,73,8,Approved
+S1441,Need to visit home due to personal reason,Emergency,4,96,9,Rejected
+S1442,Seminar presentation outside campus,Medical,2,84,5,Approved
+S1443,Health issue,Personal,2,57,1,Approved
+S1444,Project submission in another department,Academic,6,60,5,Rejected
+S1445,Attending a relative's wedding,Emergency,3,96,2,Approved
+S1446,Headache and body pain,Academic,7,51,0,Rejected
+S1447,Medical appointment scheduled,Emergency,3,68,10,Rejected
+S1448,Academic event participation,Emergency,5,72,5,Approved
+S1449,Need to attend competition,Medical,6,75,5,Approved
+S1450,Family emergency at home,Personal,2,78,2,Approved
+S1451,Urgent family issue,Academic,7,71,2,Rejected
+S1452,Project submission in another department,Personal,1,63,5,Rejected
+S1453,Family emergency at home,Academic,5,61,8,Rejected
+S1454,I have a fever and need rest,Personal,5,57,4,Approved
+S1455,Medical appointment scheduled,Medical,4,73,8,Approved
+S1456,Medical appointment scheduled,Medical,2,60,9,Rejected
+S1457,Going to attend a workshop,Emergency,7,81,8,Approved
+S1458,I have a fever and need rest,Emergency,5,95,7,Approved
+S1459,Going to attend cousin's marriage,Emergency,2,81,10,Approved
+S1460,Urgent family issue,Medical,6,68,0,Approved
+S1461,Want to attend a friend's ceremony,Personal,6,91,7,Approved
+S1462,Need to attend competition,Personal,3,63,3,Approved
+S1463,Need to attend competition,Academic,7,94,6,Rejected
+S1464,Severe cold and cough,Academic,5,71,7,Approved
+S1465,Family emergency at home,Emergency,1,90,9,Approved
+S1466,Severe cold and cough,Academic,1,74,10,Approved
+S1467,Academic event participation,Personal,3,83,4,Approved
+S1468,Going to attend a workshop,Emergency,6,61,4,Rejected
+S1469,Academic event participation,Personal,6,85,3,Rejected
+S1470,Going to attend cousin's marriage,Academic,7,70,5,Approved
+S1471,Travelling to hometown,Academic,3,99,1,Approved
+S1472,Academic event participation,Personal,4,84,9,Approved
+S1473,Headache and body pain,Emergency,6,53,3,Approved
+S1474,Family emergency at home,Academic,4,50,5,Rejected
+S1475,Severe cold and cough,Personal,1,72,2,Approved
+S1476,Want to attend a friend's ceremony,Emergency,5,88,6,Approved
+S1477,Need to visit home due to personal reason,Personal,2,50,1,Approved
+S1478,Going to attend a workshop,Emergency,5,62,0,Approved
+S1479,Going to attend a workshop,Emergency,4,84,8,Rejected
+S1480,Medical checkup required,Emergency,4,80,10,Rejected
+S1481,Health issue,Academic,5,82,0,Rejected
+S1482,Going to attend cousin's marriage,Medical,3,64,10,Rejected
+S1483,Want to attend a friend's ceremony,Personal,5,86,1,Rejected
+S1484,Medical appointment scheduled,Personal,2,58,5,Rejected
+S1485,Severe cold and cough,Academic,7,51,10,Approved
+S1486,Headache and body pain,Academic,5,68,7,Rejected
+S1487,Visiting home for festival,Medical,3,89,5,Approved
+S1488,Travelling to hometown,Medical,3,82,9,Approved
+S1489,Urgent family issue,Academic,5,86,9,Rejected
+S1490,Need to attend competition,Personal,6,87,10,Approved
+S1491,Family emergency at home,Academic,7,66,4,Rejected
+S1492,Going to attend a workshop,Emergency,2,57,9,Rejected
+S1493,Going to attend cousin's marriage,Medical,2,92,0,Approved
+S1494,Going to attend a workshop,Medical,1,78,4,Approved
+S1495,Need to visit home due to personal reason,Personal,7,71,10,Approved
+S1496,Travelling to hometown,Personal,6,53,10,Approved
+S1497,Seminar presentation outside campus,Academic,5,56,9,Rejected
+S1498,Going to attend a workshop,Medical,7,57,4,Rejected
+S1499,Going to attend a workshop,Academic,1,86,9,Approved
+S1500,Urgent family issue,Personal,7,100,7,Approved
+S1501,Severe cold and cough,Personal,4,73,4,Approved
+S1502,Health issue,Personal,4,77,2,Approved
+S1503,Seminar presentation outside campus,Academic,1,67,6,Rejected
+S1504,Need to attend competition,Personal,1,74,1,Approved
+S1505,Headache and body pain,Emergency,7,54,7,Approved
+S1506,Seminar presentation outside campus,Medical,6,62,8,Rejected
+S1507,I have a fever and need rest,Personal,2,83,6,Approved
+S1508,Severe cold and cough,Medical,4,73,1,Approved
+S1509,Family emergency at home,Academic,3,98,5,Approved
+S1510,Going to attend a workshop,Medical,7,92,7,Approved
+S1511,Participating in college fest,Emergency,4,84,2,Rejected
+S1512,Seminar presentation outside campus,Academic,1,73,10,Approved
+S1513,Medical appointment scheduled,Academic,3,92,5,Rejected
+S1514,Academic event participation,Personal,2,71,3,Approved
+S1515,Headache and body pain,Emergency,2,67,1,Approved
+S1516,Headache and body pain,Emergency,1,84,0,Approved
+S1517,Going to attend cousin's marriage,Academic,1,62,1,Approved
+S1518,Travelling to hometown,Emergency,6,69,1,Approved
+S1519,Want to attend a friend's ceremony,Academic,2,87,0,Approved
+S1520,I have a fever and need rest,Academic,6,92,9,Rejected
+S1521,Going to attend a workshop,Personal,4,66,3,Approved
+S1522,Going to attend cousin's marriage,Personal,4,63,6,Rejected
+S1523,Medical checkup required,Personal,1,86,1,Approved
+S1524,Medical checkup required,Academic,4,78,9,Rejected
+S1525,Health issue,Personal,5,91,2,Rejected
+S1526,Family emergency at home,Medical,3,78,10,Approved
+S1527,Health issue,Emergency,3,74,9,Approved
+S1528,Attending a relative's wedding,Medical,2,91,2,Approved
+S1529,Health issue,Personal,4,57,7,Rejected
+S1530,Urgent family issue,Personal,4,86,5,Approved
+S1531,Urgent family issue,Medical,3,84,9,Approved
+S1532,Academic event participation,Academic,2,65,10,Rejected
+S1533,Academic event participation,Medical,4,95,0,Approved
+S1534,Need to attend competition,Academic,7,90,7,Approved
+S1535,Travelling to hometown,Emergency,2,88,0,Approved
+S1536,Want to attend a friend's ceremony,Medical,5,65,9,Rejected
+S1537,Medical appointment scheduled,Academic,4,62,9,Approved
+S1538,Severe cold and cough,Emergency,5,59,9,Rejected
+S1539,Going to attend a workshop,Personal,6,90,10,Approved
+S1540,Travelling to hometown,Personal,6,88,7,Rejected
+S1541,Going to attend cousin's marriage,Personal,4,68,5,Rejected
+S1542,Visiting home for festival,Personal,4,66,5,Rejected
+S1543,Need to visit home due to personal reason,Personal,4,53,5,Rejected
+S1544,Travelling to hometown,Emergency,4,89,1,Rejected
+S1545,Medical checkup required,Academic,7,58,5,Rejected
+S1546,Need to attend competition,Medical,6,77,7,Approved
+S1547,Need to visit home due to personal reason,Personal,4,94,4,Rejected
+S1548,Headache and body pain,Medical,3,83,2,Approved
+S1549,Medical checkup required,Personal,3,91,2,Approved
+S1550,Visiting home for festival,Emergency,2,81,9,Rejected
+S1551,Family emergency at home,Emergency,7,89,5,Rejected
+S1552,Medical appointment scheduled,Emergency,4,56,8,Rejected
+S1553,Visiting home for festival,Emergency,5,83,0,Rejected
+S1554,Want to attend a friend's ceremony,Emergency,5,73,8,Approved
+S1555,Travelling to hometown,Emergency,5,51,1,Approved
+S1556,Health issue,Academic,4,88,5,Approved
+S1557,I have a fever and need rest,Medical,2,66,6,Approved
+S1558,Medical checkup required,Medical,1,53,3,Approved
+S1559,Health issue,Emergency,5,97,9,Rejected
+S1560,Health issue,Emergency,3,58,3,Rejected
+S1561,Visiting home for festival,Medical,5,58,10,Rejected
+S1562,Family emergency at home,Emergency,5,67,3,Approved
+S1563,Project submission in another department,Personal,1,50,6,Rejected
+S1564,Headache and body pain,Medical,2,98,6,Approved
+S1565,Seminar presentation outside campus,Medical,1,99,4,Approved
+S1566,Severe cold and cough,Academic,7,66,2,Approved
+S1567,Participating in college fest,Personal,3,94,5,Approved
+S1568,Severe cold and cough,Personal,7,74,2,Rejected
+S1569,Need to visit home due to personal reason,Personal,6,69,5,Rejected
+S1570,Medical checkup required,Emergency,2,91,6,Approved
+S1571,Headache and body pain,Emergency,7,52,6,Rejected
+S1572,Seminar presentation outside campus,Emergency,4,67,9,Approved
+S1573,Need to visit home due to personal reason,Personal,5,56,9,Approved
+S1574,Medical appointment scheduled,Personal,7,91,8,Approved
+S1575,Headache and body pain,Emergency,7,97,2,Rejected
+S1576,Severe cold and cough,Medical,6,75,7,Approved
+S1577,Participating in college fest,Emergency,6,71,7,Approved
+S1578,Seminar presentation outside campus,Medical,2,97,7,Approved
+S1579,Participating in college fest,Medical,2,87,5,Approved
+S1580,Academic event participation,Academic,3,96,0,Approved
+S1581,Medical appointment scheduled,Medical,5,94,10,Approved
+S1582,Health issue,Emergency,4,95,8,Rejected
+S1583,Medical appointment scheduled,Academic,1,91,0,Approved
+S1584,Medical checkup required,Academic,2,98,8,Rejected
+S1585,Participating in college fest,Emergency,6,53,0,Approved
+S1586,Attending a relative's wedding,Medical,3,56,0,Approved
+S1587,Want to attend a friend's ceremony,Emergency,2,52,4,Approved
+S1588,Severe cold and cough,Personal,4,54,0,Approved
+S1589,Urgent family issue,Emergency,5,86,5,Rejected
+S1590,Going to attend a workshop,Personal,6,70,7,Approved
+S1591,Travelling to hometown,Academic,3,85,9,Rejected
+S1592,Family emergency at home,Medical,7,97,6,Approved
+S1593,Headache and body pain,Medical,1,58,1,Approved
+S1594,Urgent family issue,Medical,4,53,2,Approved
+S1595,Need to visit home due to personal reason,Academic,3,100,4,Rejected
+S1596,Visiting home for festival,Emergency,2,89,4,Approved
+S1597,Severe cold and cough,Personal,3,87,1,Approved
+S1598,Travelling to hometown,Academic,1,63,9,Approved
+S1599,Family emergency at home,Emergency,1,63,2,Approved
+S1600,Going to attend cousin's marriage,Personal,5,72,5,Rejected
+S1601,Headache and body pain,Personal,3,70,5,Approved
+S1602,Participating in college fest,Academic,2,96,2,Approved
+S1603,Academic event participation,Personal,4,76,6,Approved
+S1604,Academic event participation,Academic,4,56,10,Rejected
+S1605,Headache and body pain,Medical,7,70,2,Approved
+S1606,Going to attend cousin's marriage,Personal,6,87,0,Approved
+S1607,Going to attend cousin's marriage,Medical,6,93,8,Approved
+S1608,Severe cold and cough,Emergency,1,60,9,Approved
+S1609,I have a fever and need rest,Emergency,6,95,3,Rejected
+S1610,Urgent family issue,Medical,6,71,7,Approved
+S1611,Need to attend competition,Personal,1,59,8,Rejected
+S1612,Going to attend cousin's marriage,Academic,4,53,1,Approved
+S1613,Medical checkup required,Medical,5,95,10,Approved
+S1614,Family emergency at home,Medical,6,56,7,Rejected
+S1615,I have a fever and need rest,Medical,1,55,10,Rejected
+S1616,I have a fever and need rest,Personal,5,82,2,Rejected
+S1617,Attending a relative's wedding,Personal,1,55,10,Approved
+S1618,Visiting home for festival,Medical,1,73,0,Approved
+S1619,Medical checkup required,Personal,1,60,4,Approved
+S1620,Medical checkup required,Personal,7,58,8,Approved
+S1621,Seminar presentation outside campus,Emergency,5,50,4,Approved
+S1622,Academic event participation,Emergency,2,77,6,Approved
+S1623,Severe cold and cough,Medical,4,50,1,Approved
+S1624,Attending a relative's wedding,Emergency,1,99,1,Approved
+S1625,Severe cold and cough,Medical,5,89,5,Approved
+S1626,Family emergency at home,Academic,5,58,3,Approved
+S1627,Academic event participation,Personal,2,81,5,Approved
+S1628,Visiting home for festival,Medical,2,82,7,Approved
+S1629,Attending a relative's wedding,Medical,6,77,4,Approved
+S1630,Going to attend cousin's marriage,Academic,1,77,5,Approved
+S1631,Severe cold and cough,Personal,3,75,10,Approved
+S1632,Going to attend cousin's marriage,Emergency,5,53,7,Rejected
+S1633,Headache and body pain,Personal,6,53,9,Rejected
+S1634,Seminar presentation outside campus,Personal,2,94,1,Approved
+S1635,Headache and body pain,Personal,2,83,8,Approved
+S1636,Health issue,Academic,4,93,3,Rejected
+S1637,Travelling to hometown,Academic,4,84,7,Approved
+S1638,Need to attend competition,Medical,4,53,9,Rejected
+S1639,Attending a relative's wedding,Medical,2,60,8,Rejected
+S1640,Project submission in another department,Academic,4,80,9,Rejected
+S1641,Health issue,Personal,4,86,0,Approved
+S1642,Family emergency at home,Academic,2,99,8,Approved
+S1643,Want to attend a friend's ceremony,Personal,7,53,8,Approved
+S1644,Seminar presentation outside campus,Emergency,1,87,8,Rejected
+S1645,Seminar presentation outside campus,Emergency,6,74,4,Rejected
+S1646,Project submission in another department,Emergency,4,61,4,Rejected
+S1647,Participating in college fest,Academic,3,90,3,Approved
+S1648,Health issue,Medical,6,91,9,Approved
+S1649,Headache and body pain,Medical,4,85,5,Approved
+S1650,Travelling to hometown,Emergency,3,67,9,Rejected
+S1651,Travelling to hometown,Academic,3,98,1,Rejected
+S1652,Severe cold and cough,Academic,6,94,3,Rejected
+S1653,Academic event participation,Academic,3,99,9,Rejected
+S1654,Need to attend competition,Academic,4,65,10,Approved
+S1655,Family emergency at home,Personal,6,76,6,Approved
+S1656,Medical checkup required,Personal,2,95,6,Rejected
+S1657,Health issue,Academic,7,90,4,Rejected
+S1658,Need to visit home due to personal reason,Emergency,5,90,9,Rejected
+S1659,Severe cold and cough,Medical,5,86,9,Approved
+S1660,Need to visit home due to personal reason,Emergency,5,93,0,Rejected
+S1661,Going to attend cousin's marriage,Academic,6,66,2,Rejected
+S1662,Project submission in another department,Emergency,1,91,1,Approved
+S1663,Project submission in another department,Medical,7,56,1,Rejected
+S1664,Health issue,Emergency,7,87,1,Approved
+S1665,Participating in college fest,Emergency,7,81,8,Rejected
+S1666,Medical checkup required,Personal,5,69,8,Rejected
+S1667,Health issue,Academic,1,57,3,Approved
+S1668,Headache and body pain,Medical,5,93,0,Approved
+S1669,Medical checkup required,Medical,1,91,5,Approved
+S1670,Travelling to hometown,Medical,4,90,7,Approved
+S1671,Going to attend a workshop,Academic,4,52,10,Rejected
+S1672,Going to attend a workshop,Personal,7,55,3,Approved
+S1673,Medical checkup required,Academic,1,83,8,Rejected
+S1674,Severe cold and cough,Academic,7,73,2,Approved
+S1675,Academic event participation,Medical,1,83,1,Approved
+S1676,Going to attend a workshop,Emergency,7,77,0,Approved
+S1677,Headache and body pain,Academic,5,56,10,Rejected
+S1678,Visiting home for festival,Personal,6,71,3,Rejected
+S1679,Going to attend cousin's marriage,Medical,2,55,8,Rejected
+S1680,Visiting home for festival,Personal,5,54,4,Approved
+S1681,Health issue,Personal,3,70,6,Approved
+S1682,Need to visit home due to personal reason,Medical,6,84,9,Approved
+S1683,Severe cold and cough,Medical,2,99,10,Approved
+S1684,Want to attend a friend's ceremony,Personal,1,87,1,Approved
+S1685,Severe cold and cough,Emergency,6,79,7,Rejected
+S1686,Urgent family issue,Medical,7,77,6,Approved
+S1687,Family emergency at home,Personal,4,87,3,Approved
+S1688,Need to attend competition,Academic,4,86,8,Rejected
+S1689,Seminar presentation outside campus,Medical,7,98,2,Approved
+S1690,Going to attend cousin's marriage,Personal,5,52,8,Rejected
+S1691,Participating in college fest,Emergency,3,96,9,Rejected
+S1692,Academic event participation,Medical,1,94,5,Approved
+S1693,Medical checkup required,Personal,5,91,6,Approved
+S1694,Project submission in another department,Emergency,2,99,2,Approved
+S1695,Seminar presentation outside campus,Academic,7,53,5,Rejected
+S1696,Headache and body pain,Emergency,4,90,9,Rejected
+S1697,Academic event participation,Academic,3,53,2,Rejected
+S1698,Going to attend cousin's marriage,Academic,7,83,8,Approved
+S1699,Academic event participation,Emergency,4,75,4,Approved
+S1700,Severe cold and cough,Emergency,6,96,0,Approved
+S1701,Visiting home for festival,Academic,5,66,9,Approved
+S1702,Project submission in another department,Academic,6,57,4,Approved
+S1703,Severe cold and cough,Emergency,1,75,3,Approved
+S1704,I have a fever and need rest,Medical,3,72,1,Approved
+S1705,Attending a relative's wedding,Emergency,5,80,4,Approved
+S1706,Attending a relative's wedding,Medical,1,57,4,Approved
+S1707,Attending a relative's wedding,Academic,3,50,10,Approved
+S1708,Medical appointment scheduled,Personal,5,86,9,Rejected
+S1709,Health issue,Medical,5,89,5,Approved
+S1710,Medical appointment scheduled,Academic,5,98,10,Approved
+S1711,Visiting home for festival,Emergency,5,87,1,Approved
+S1712,Family emergency at home,Personal,6,66,6,Approved
+S1713,Urgent family issue,Medical,4,88,0,Approved
+S1714,Going to attend a workshop,Emergency,3,57,0,Approved
+S1715,Family emergency at home,Medical,5,92,2,Approved
+S1716,Urgent family issue,Personal,5,80,5,Rejected
+S1717,Urgent family issue,Personal,2,92,0,Approved
+S1718,Urgent family issue,Medical,1,59,0,Approved
+S1719,Medical checkup required,Personal,4,90,4,Rejected
+S1720,Medical checkup required,Medical,6,50,5,Rejected
+S1721,Travelling to hometown,Personal,3,66,6,Approved
+S1722,Medical checkup required,Academic,3,52,8,Approved
+S1723,Visiting home for festival,Personal,2,81,9,Rejected
+S1724,Project submission in another department,Medical,4,63,2,Rejected
+S1725,Want to attend a friend's ceremony,Personal,2,61,4,Approved
+S1726,Project submission in another department,Academic,6,92,0,Rejected
+S1727,Health issue,Medical,4,51,8,Approved
+S1728,Going to attend a workshop,Emergency,2,58,9,Rejected
+S1729,Seminar presentation outside campus,Personal,4,67,3,Approved
+S1730,Health issue,Emergency,7,53,8,Approved
+S1731,Academic event participation,Medical,6,76,9,Approved
+S1732,Visiting home for festival,Personal,1,76,2,Approved
+S1733,Travelling to hometown,Personal,7,55,7,Approved
+S1734,Medical appointment scheduled,Emergency,7,67,1,Approved
+S1735,Seminar presentation outside campus,Academic,2,89,0,Approved
+S1736,Academic event participation,Academic,6,64,3,Approved
+S1737,Medical checkup required,Emergency,6,77,8,Approved
+S1738,Medical appointment scheduled,Personal,1,95,9,Rejected
+S1739,Need to visit home due to personal reason,Personal,5,69,6,Rejected
+S1740,Medical appointment scheduled,Emergency,3,98,2,Rejected
+S1741,Medical checkup required,Personal,1,64,9,Rejected
+S1742,Need to attend competition,Academic,7,86,10,Rejected
+S1743,Want to attend a friend's ceremony,Medical,4,64,7,Approved
+S1744,Medical appointment scheduled,Personal,3,73,6,Approved
+S1745,Academic event participation,Personal,3,54,5,Rejected
+S1746,Family emergency at home,Medical,6,87,4,Approved
+S1747,Visiting home for festival,Personal,2,74,4,Approved
+S1748,Going to attend a workshop,Personal,2,89,1,Approved
+S1749,Severe cold and cough,Medical,2,53,8,Rejected
+S1750,I have a fever and need rest,Medical,1,88,3,Approved
+S1751,Going to attend a workshop,Emergency,2,61,2,Approved
+S1752,Need to attend competition,Personal,3,63,9,Approved
+S1753,Headache and body pain,Personal,1,82,6,Approved
+S1754,Want to attend a friend's ceremony,Academic,6,76,6,Approved
+S1755,Medical appointment scheduled,Academic,6,91,8,Approved
+S1756,Seminar presentation outside campus,Emergency,6,86,3,Approved
+S1757,Health issue,Personal,4,81,4,Approved
+S1758,Severe cold and cough,Academic,5,74,2,Approved
+S1759,Going to attend a workshop,Personal,5,87,10,Approved
+S1760,Severe cold and cough,Medical,6,67,3,Approved
+S1761,Headache and body pain,Personal,4,53,9,Approved
+S1762,Family emergency at home,Emergency,2,61,0,Approved
+S1763,Need to attend competition,Medical,4,91,8,Approved
+S1764,Need to attend competition,Medical,1,51,9,Rejected
+S1765,Attending a relative's wedding,Personal,7,78,4,Approved
+S1766,Travelling to hometown,Personal,5,69,3,Rejected
+S1767,Want to attend a friend's ceremony,Academic,2,98,9,Rejected
+S1768,Severe cold and cough,Medical,7,80,2,Approved
+S1769,Health issue,Personal,1,100,9,Approved
+S1770,Visiting home for festival,Personal,6,61,10,Rejected
+S1771,Going to attend a workshop,Personal,5,86,3,Approved
+S1772,Medical checkup required,Medical,3,83,5,Approved
+S1773,Project submission in another department,Medical,1,66,6,Approved
+S1774,I have a fever and need rest,Academic,3,95,0,Approved
+S1775,Visiting home for festival,Academic,7,79,0,Approved
+S1776,Going to attend cousin's marriage,Academic,5,87,2,Approved
+S1777,Seminar presentation outside campus,Personal,5,55,4,Rejected
+S1778,Visiting home for festival,Medical,7,95,3,Approved
+S1779,Visiting home for festival,Personal,1,90,4,Approved
+S1780,Visiting home for festival,Personal,6,66,9,Approved
+S1781,Travelling to hometown,Medical,2,90,1,Approved
+S1782,Urgent family issue,Personal,7,62,7,Rejected
+S1783,Medical checkup required,Emergency,3,66,10,Approved
+S1784,I have a fever and need rest,Personal,7,92,4,Approved
+S1785,Need to attend competition,Academic,4,70,2,Approved
+S1786,Visiting home for festival,Medical,3,72,8,Approved
+S1787,Project submission in another department,Medical,6,52,3,Approved
+S1788,Need to visit home due to personal reason,Medical,5,86,7,Approved
+S1789,Project submission in another department,Emergency,3,82,8,Approved
+S1790,Health issue,Medical,2,91,10,Approved
+S1791,Seminar presentation outside campus,Academic,2,70,3,Approved
+S1792,Family emergency at home,Emergency,1,98,7,Approved
+S1793,Going to attend a workshop,Emergency,2,64,10,Rejected
+S1794,Health issue,Emergency,3,51,2,Rejected
+S1795,Participating in college fest,Academic,2,64,7,Approved
+S1796,Seminar presentation outside campus,Medical,1,86,3,Approved
+S1797,Need to visit home due to personal reason,Medical,2,66,4,Approved
+S1798,Want to attend a friend's ceremony,Emergency,4,59,9,Rejected
+S1799,Visiting home for festival,Personal,4,52,2,Approved
+S1800,Project submission in another department,Academic,3,67,4,Rejected
+S1801,Going to attend a workshop,Personal,7,79,9,Rejected
+S1802,Medical appointment scheduled,Personal,3,59,5,Rejected
+S1803,I have a fever and need rest,Emergency,2,84,5,Rejected
+S1804,Medical checkup required,Emergency,7,62,6,Rejected
+S1805,Headache and body pain,Academic,4,83,4,Approved
+S1806,Going to attend cousin's marriage,Emergency,6,52,3,Approved
+S1807,Health issue,Emergency,7,83,10,Rejected
+S1808,Attending a relative's wedding,Medical,7,62,9,Rejected
+S1809,Participating in college fest,Emergency,1,73,8,Rejected
+S1810,Urgent family issue,Academic,7,78,10,Rejected
+S1811,Urgent family issue,Medical,3,56,0,Rejected
+S1812,I have a fever and need rest,Academic,6,52,1,Approved
+S1813,Headache and body pain,Medical,7,80,0,Approved
+S1814,Academic event participation,Medical,5,85,5,Approved
+S1815,Want to attend a friend's ceremony,Academic,6,53,6,Rejected
+S1816,I have a fever and need rest,Personal,4,87,0,Rejected
+S1817,Participating in college fest,Emergency,4,76,10,Approved
+S1818,Headache and body pain,Personal,6,75,10,Rejected
+S1819,Family emergency at home,Personal,7,50,4,Approved
+S1820,Medical appointment scheduled,Personal,2,83,5,Rejected
+S1821,Medical appointment scheduled,Academic,3,57,6,Rejected
+S1822,Medical checkup required,Personal,1,93,2,Approved
+S1823,Urgent family issue,Emergency,3,60,8,Rejected
+S1824,Going to attend cousin's marriage,Personal,4,82,2,Rejected
+S1825,Project submission in another department,Emergency,4,57,3,Rejected
+S1826,Health issue,Medical,6,59,8,Approved
+S1827,Medical appointment scheduled,Emergency,1,91,2,Approved
+S1828,I have a fever and need rest,Academic,1,92,3,Approved
+S1829,Visiting home for festival,Academic,2,90,5,Rejected
+S1830,Severe cold and cough,Medical,3,63,10,Rejected
+S1831,Attending a relative's wedding,Emergency,5,89,5,Rejected
+S1832,Travelling to hometown,Medical,2,81,1,Approved
+S1833,Going to attend a workshop,Medical,4,72,8,Approved
+S1834,Headache and body pain,Emergency,2,63,0,Approved
+S1835,Medical checkup required,Academic,1,69,3,Approved
+S1836,Project submission in another department,Medical,4,59,1,Rejected
+S1837,Severe cold and cough,Personal,4,85,8,Rejected
+S1838,Seminar presentation outside campus,Academic,3,98,1,Rejected
+S1839,Going to attend cousin's marriage,Emergency,1,62,0,Approved
+S1840,Urgent family issue,Emergency,2,81,1,Approved
+S1841,Seminar presentation outside campus,Emergency,2,99,10,Rejected
+S1842,Visiting home for festival,Medical,3,67,7,Approved
+S1843,Participating in college fest,Personal,4,55,5,Rejected
+S1844,Urgent family issue,Emergency,6,93,8,Approved
+S1845,Going to attend a workshop,Emergency,1,77,7,Rejected
+S1846,Travelling to hometown,Medical,7,96,2,Approved
+S1847,Attending a relative's wedding,Emergency,5,90,2,Approved
+S1848,Seminar presentation outside campus,Personal,4,86,1,Rejected
+S1849,Urgent family issue,Personal,2,59,10,Approved
+S1850,Going to attend cousin's marriage,Personal,2,50,4,Approved
+S1851,Participating in college fest,Medical,6,93,6,Approved
+S1852,Severe cold and cough,Medical,1,56,3,Approved
+S1853,Going to attend a workshop,Personal,6,82,0,Approved
+S1854,Visiting home for festival,Emergency,5,81,8,Approved
+S1855,Academic event participation,Medical,4,76,2,Approved
+S1856,Headache and body pain,Emergency,4,71,6,Rejected
+S1857,Severe cold and cough,Emergency,6,88,2,Approved
+S1858,Visiting home for festival,Emergency,6,87,5,Rejected
+S1859,Going to attend cousin's marriage,Academic,5,94,5,Approved
+S1860,Medical appointment scheduled,Academic,7,76,1,Approved
+S1861,Medical checkup required,Emergency,7,78,5,Approved
+S1862,Travelling to hometown,Emergency,3,79,9,Approved
+S1863,Project submission in another department,Personal,6,63,6,Rejected
+S1864,Participating in college fest,Personal,3,70,6,Rejected
+S1865,Urgent family issue,Emergency,1,81,4,Approved
+S1866,Going to attend cousin's marriage,Personal,6,90,6,Approved
+S1867,Medical checkup required,Emergency,6,55,4,Approved
+S1868,Attending a relative's wedding,Academic,7,60,4,Rejected
+S1869,Participating in college fest,Medical,7,64,7,Rejected
+S1870,Visiting home for festival,Personal,7,88,9,Approved
+S1871,Academic event participation,Emergency,1,95,5,Approved
+S1872,Going to attend a workshop,Personal,6,87,9,Approved
+S1873,Medical checkup required,Personal,4,88,0,Rejected
+S1874,Want to attend a friend's ceremony,Personal,3,99,5,Approved
+S1875,Academic event participation,Academic,6,91,10,Rejected
+S1876,I have a fever and need rest,Academic,6,96,0,Rejected
+S1877,Academic event participation,Personal,3,64,9,Rejected
+S1878,Visiting home for festival,Personal,4,51,7,Rejected
+S1879,Severe cold and cough,Academic,5,78,1,Approved
+S1880,Health issue,Academic,1,93,2,Approved
+S1881,Project submission in another department,Personal,3,51,1,Rejected
+S1882,Medical appointment scheduled,Medical,4,74,5,Approved
+S1883,Attending a relative's wedding,Medical,4,93,5,Approved
+S1884,Health issue,Emergency,6,88,3,Rejected
+S1885,Want to attend a friend's ceremony,Academic,1,67,1,Approved
+S1886,Medical appointment scheduled,Academic,2,96,0,Approved
+S1887,Going to attend cousin's marriage,Personal,7,73,10,Approved
+S1888,Seminar presentation outside campus,Personal,1,59,10,Rejected
+S1889,Participating in college fest,Academic,7,88,5,Rejected
+S1890,Visiting home for festival,Medical,4,65,4,Rejected
+S1891,Severe cold and cough,Medical,1,55,5,Rejected
+S1892,I have a fever and need rest,Medical,2,76,6,Approved
+S1893,Urgent family issue,Personal,4,68,7,Rejected
+S1894,Seminar presentation outside campus,Personal,6,73,6,Rejected
+S1895,Medical appointment scheduled,Personal,2,67,10,Approved
+S1896,Family emergency at home,Medical,5,94,6,Approved
+S1897,Need to visit home due to personal reason,Emergency,3,89,6,Rejected
+S1898,Attending a relative's wedding,Medical,3,50,1,Approved
+S1899,Want to attend a friend's ceremony,Academic,2,61,6,Approved
+S1900,Project submission in another department,Medical,4,69,5,Approved
+S1901,Family emergency at home,Academic,6,50,0,Approved
+S1902,Going to attend cousin's marriage,Academic,6,100,2,Rejected
+S1903,Going to attend a workshop,Personal,3,73,2,Approved
+S1904,Medical appointment scheduled,Emergency,7,67,10,Approved
+S1905,Participating in college fest,Personal,7,76,10,Approved
+S1906,Going to attend cousin's marriage,Medical,6,89,6,Approved
+S1907,Health issue,Medical,2,89,4,Approved
+S1908,Headache and body pain,Medical,2,86,4,Approved
+S1909,Travelling to hometown,Personal,3,87,2,Rejected
+S1910,Family emergency at home,Medical,1,69,8,Approved
+S1911,I have a fever and need rest,Emergency,5,57,5,Rejected
+S1912,Health issue,Medical,6,71,3,Approved
+S1913,Health issue,Academic,1,90,4,Approved
+S1914,Medical appointment scheduled,Emergency,7,78,9,Rejected
+S1915,Urgent family issue,Academic,2,97,5,Rejected
+S1916,Severe cold and cough,Academic,6,58,10,Approved
+S1917,Attending a relative's wedding,Academic,4,87,1,Rejected
+S1918,Family emergency at home,Medical,2,95,2,Approved
+S1919,Health issue,Medical,2,57,0,Approved
+S1920,Severe cold and cough,Emergency,7,53,4,Approved
+S1921,Medical appointment scheduled,Personal,2,52,7,Approved
+S1922,Project submission in another department,Emergency,7,62,1,Approved
+S1923,Want to attend a friend's ceremony,Personal,4,54,3,Approved
+S1924,Participating in college fest,Academic,1,66,5,Approved
+S1925,Urgent family issue,Medical,4,64,5,Approved
+S1926,Health issue,Academic,6,91,3,Approved
+S1927,Project submission in another department,Personal,5,54,1,Rejected
+S1928,Need to visit home due to personal reason,Personal,4,87,5,Approved
+S1929,Medical checkup required,Personal,1,72,10,Rejected
+S1930,Medical appointment scheduled,Academic,5,94,8,Approved
+S1931,Academic event participation,Personal,7,96,5,Approved
+S1932,Need to attend competition,Medical,6,78,2,Approved
+S1933,Seminar presentation outside campus,Personal,2,79,5,Rejected
+S1934,Travelling to hometown,Emergency,1,89,2,Approved
+S1935,Going to attend a workshop,Personal,4,60,0,Approved
+S1936,I have a fever and need rest,Medical,3,62,7,Rejected
+S1937,Travelling to hometown,Academic,1,77,2,Approved
+S1938,Severe cold and cough,Emergency,5,51,7,Rejected
+S1939,Medical appointment scheduled,Emergency,6,55,9,Approved
+S1940,Visiting home for festival,Academic,5,91,1,Approved
+S1941,Severe cold and cough,Medical,6,67,1,Approved
+S1942,Academic event participation,Emergency,2,88,5,Approved
+S1943,I have a fever and need rest,Personal,2,60,10,Rejected
+S1944,Headache and body pain,Emergency,1,73,9,Rejected
+S1945,Project submission in another department,Personal,6,59,8,Rejected
+S1946,Need to attend competition,Academic,3,65,1,Rejected
+S1947,Need to visit home due to personal reason,Emergency,4,72,8,Approved
+S1948,Attending a relative's wedding,Emergency,4,88,8,Approved
+S1949,Visiting home for festival,Medical,3,68,7,Approved
+S1950,Academic event participation,Emergency,1,65,9,Approved
+S1951,Severe cold and cough,Emergency,7,76,0,Rejected
+S1952,Headache and body pain,Personal,1,74,0,Approved
+S1953,I have a fever and need rest,Personal,3,99,2,Rejected
+S1954,Headache and body pain,Medical,3,65,10,Rejected
+S1955,Travelling to hometown,Medical,3,68,6,Approved
+S1956,Going to attend a workshop,Emergency,1,54,0,Approved
+S1957,Need to visit home due to personal reason,Emergency,1,59,1,Approved
+S1958,Attending a relative's wedding,Medical,6,68,4,Approved
+S1959,Seminar presentation outside campus,Medical,3,58,3,Approved
+S1960,Project submission in another department,Personal,7,95,9,Approved
+S1961,Health issue,Medical,2,61,0,Approved
+S1962,Severe cold and cough,Medical,6,97,9,Approved
+S1963,Travelling to hometown,Emergency,4,97,1,Approved
+S1964,Academic event participation,Academic,3,50,1,Approved
+S1965,Headache and body pain,Personal,6,70,2,Rejected
+S1966,Want to attend a friend's ceremony,Academic,4,85,3,Rejected
+S1967,Travelling to hometown,Emergency,2,63,3,Approved
+S1968,Need to visit home due to personal reason,Medical,2,92,9,Approved
+S1969,Need to visit home due to personal reason,Personal,3,64,6,Approved
+S1970,Going to attend cousin's marriage,Academic,6,93,2,Rejected
+S1971,Going to attend cousin's marriage,Personal,6,97,4,Approved
+S1972,Severe cold and cough,Medical,7,52,10,Approved
+S1973,Going to attend cousin's marriage,Academic,3,52,8,Rejected
+S1974,Going to attend cousin's marriage,Medical,5,54,0,Approved
+S1975,Going to attend cousin's marriage,Medical,7,65,8,Rejected
+S1976,Going to attend a workshop,Emergency,5,52,2,Rejected
+S1977,Attending a relative's wedding,Emergency,7,86,6,Rejected
+S1978,Family emergency at home,Emergency,7,97,1,Approved
+S1979,Academic event participation,Academic,3,99,7,Rejected
+S1980,Want to attend a friend's ceremony,Academic,4,57,0,Approved
+S1981,Family emergency at home,Emergency,2,65,6,Approved
+S1982,Going to attend a workshop,Medical,5,57,7,Approved
+S1983,Headache and body pain,Medical,4,76,8,Approved
+S1984,Medical appointment scheduled,Personal,1,55,7,Rejected
+S1985,Going to attend a workshop,Emergency,6,65,9,Approved
+S1986,Need to attend competition,Personal,2,62,0,Approved
+S1987,Headache and body pain,Personal,5,94,2,Rejected
+S1988,Visiting home for festival,Personal,2,70,1,Approved
+S1989,Medical appointment scheduled,Medical,7,87,7,Approved
+S1990,Going to attend a workshop,Personal,2,55,3,Approved
+S1991,I have a fever and need rest,Personal,3,59,2,Rejected
+S1992,Family emergency at home,Emergency,1,94,2,Approved
+S1993,Going to attend cousin's marriage,Academic,4,92,8,Approved
+S1994,Headache and body pain,Emergency,3,58,10,Approved
+S1995,Academic event participation,Personal,3,72,8,Approved
+S1996,Family emergency at home,Personal,5,53,5,Approved
+S1997,Need to attend competition,Medical,7,74,1,Approved
+S1998,Academic event participation,Personal,7,80,2,Approved
+S1999,Attending a relative's wedding,Personal,5,69,0,Approved
+S2000,Medical appointment scheduled,Personal,4,97,7,Approved
